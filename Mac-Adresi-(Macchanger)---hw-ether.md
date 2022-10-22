@@ -1,5 +1,6 @@
 ──(root㉿Maxwell)-[/home/maxwell]
 └─# ifconfig
+
 eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 192.168.1.51  netmask 255.255.255.0  broadcast 192.168.1.255
         inet6 fe80::140a:97ff:fe63:8158  prefixlen 64  scopeid 0x20<link>
