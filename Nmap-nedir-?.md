@@ -241,3 +241,6 @@ Hedefi daha etkili bir şekilde tarama için parametrelerin tümünü bilmekten 
 Şekil 3.7.a – Taramada Kullanılacak Olan Probların Başarı Yüzdeleri
 Nmap Nedir?
 Şekil 3.7.b – Taramada Kullanılacak Birleştirilmiş Problar ve Başarı Yüzdeleri
+
+[
+](https://www.priviasecurity.com/nmap-nedir-part-1-3/)
