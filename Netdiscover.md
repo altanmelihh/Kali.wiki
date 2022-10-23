@@ -21,10 +21,8 @@ lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
 
 ┌──(root㉿Maxwell)-[/home/maxwell]
 └─# netdiscover --help                         
-netdiscover: invalid option -- '-'
 
-Netdiscover 0.9 [Active/passive ARP reconnaissance tool]
-Written by: Jaime Penalba <jpenalbae@gmail.com>
+
 
 Usage: netdiscover [-i device] [-r range | -l file | -p] [-m file] [-F filter] [-s time] [-c count] [-n node] [-dfPLNS]
   -i device: your network device
